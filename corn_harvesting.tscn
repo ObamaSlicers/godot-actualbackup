@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://ck1tt62x4t3qb"]
+
+[ext_resource type="Texture2D" uid="uid://kpedr58175kp" path="res://Sprout Lands - Sprites - Basic pack/Objects/Basic_Plants.png" id="1_rcug1"]
+[ext_resource type="PackedScene" uid="uid://cj7yi64taffrt" path="res://collectable_component.tscn" id="2_lmaoa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rcug1"]
+atlas = ExtResource("1_rcug1")
+region = Rect2(81, 1, 14, 14)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lmaoa"]
+radius = 8.06226
+
+[node name="Sprite2D" type="Sprite2D"]
+texture = SubResource("AtlasTexture_rcug1")
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_lmaoa")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+shape = SubResource("CircleShape2D_lmaoa")

@@ -1,0 +1,64 @@
+[gd_scene load_steps=9 format=3 uid="uid://fl2fglb78ch5"]
+
+[ext_resource type="Theme" uid="uid://dlhlibtunet16" path="res://game_ui_theme.tres" id="1_bm78b"]
+[ext_resource type="Texture2D" uid="uid://bh7mpm5g3lr5c" path="res://Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Objects/Basic_tools_and_meterials.png" id="2_f5yku"]
+[ext_resource type="Script" uid="uid://ccxihu78hyxiv" path="res://tools_panel.gd" id="2_r3mhb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r3mhb"]
+atlas = ExtResource("2_f5yku")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2spl5"]
+load_path = "res://.godot/imported/Basic_tools_and_meterials.png-a89f7981f7143c8c9e43beced42c1fc4.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvv5l"]
+atlas = SubResource("CompressedTexture2D_2spl5")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6uyec"]
+load_path = "res://.godot/imported/Basic_tools_and_meterials.png-a89f7981f7143c8c9e43beced42c1fc4.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_16ymj"]
+atlas = SubResource("CompressedTexture2D_6uyec")
+region = Rect2(0, 0, 16, 16)
+
+[node name="ToolsPanel" type="PanelContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_bm78b")
+theme_type_variation = &"DarkWoodPanel"
+script = ExtResource("2_r3mhb")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="ToolAxe" type="Button" parent="MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+theme_type_variation = &"ToolButton"
+icon = SubResource("AtlasTexture_r3mhb")
+icon_alignment = 1
+
+[node name="ToolTilling" type="Button" parent="MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+theme_type_variation = &"ToolButton"
+icon = SubResource("AtlasTexture_vvv5l")
+
+[node name="ToolWateringCan" type="Button" parent="MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+theme_type_variation = &"ToolButton"
+icon = SubResource("AtlasTexture_16ymj")
+icon_alignment = 1
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolAxe" to="." method="_on_tool_axe_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolTilling" to="." method="_on_tool_tilling_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolWateringCan" to="." method="_on_tool_watering_can_pressed"]

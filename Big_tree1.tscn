@@ -1,0 +1,38 @@
+[gd_scene load_steps=8 format=3 uid="uid://bs0fuxoeoar7v"]
+
+[ext_resource type="Texture2D" uid="uid://f2ttneiygcsm" path="res://Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Objects/Basic_Grass_Biom_things.png" id="1_mpv73"]
+[ext_resource type="Script" uid="uid://k45xfghipvrn" path="res://small_tree.gd" id="2_4y8yl"]
+[ext_resource type="PackedScene" uid="uid://dy0828r7py5h6" path="res://hunt_component.tscn" id="3_b4hc5"]
+[ext_resource type="PackedScene" uid="uid://dj3a4nhyqevvg" path="res://damage_component.tscn" id="4_24r7t"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vpdib"]
+atlas = ExtResource("1_mpv73")
+region = Rect2(16, 0, 32, 32)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jxj5w"]
+radius = 5.09902
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jxj5w"]
+size = Vector2(18, 24)
+
+[node name="SmallTree" type="Sprite2D"]
+position = Vector2(0, -12)
+texture = SubResource("AtlasTexture_vpdib")
+script = ExtResource("2_4y8yl")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_jxj5w")
+
+[node name="HurtComponent" parent="." instance=ExtResource("3_b4hc5")]
+position = Vector2(9.67336, 11.5338)
+
+[node name="HurtComponentCollisionShape2D" type="CollisionShape2D" parent="HurtComponent"]
+position = Vector2(-9.67336, -10.5338)
+shape = SubResource("RectangleShape2D_jxj5w")
+debug_color = Color(0.836742, 0.205376, 0.805061, 0.42)
+
+[node name="DamageComponent" parent="." instance=ExtResource("4_24r7t")]
+max_damage = 6

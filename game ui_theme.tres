@@ -1,0 +1,105 @@
+[gd_resource type="Theme" load_steps=19 format=3 uid="uid://cwe3ajjqv2ju2"]
+
+[ext_resource type="Texture2D" uid="uid://cv3xhna2e6abo" path="res://Sprout Lands - UI Pack - Basic pack/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="1_wfsbb"]
+[ext_resource type="FontFile" uid="uid://cvhql284br3g8" path="res://Sprout Lands - UI Pack - Basic pack/Sprout Lands - UI Pack - Basic pack/fonts/pixelFont-7-8x14-sproutLands.ttf" id="2_qxpx7"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qkh64"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-edbca92760330c87d6f468382e1f6520.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ltiqq"]
+atlas = SubResource("CompressedTexture2D_qkh64")
+region = Rect2(59, 11, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_adl8n"]
+texture = SubResource("AtlasTexture_ltiqq")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_uoar4"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-edbca92760330c87d6f468382e1f6520.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4lnr0"]
+atlas = SubResource("CompressedTexture2D_uoar4")
+region = Rect2(59, 59, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ym7sf"]
+texture = SubResource("AtlasTexture_4lnr0")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0mnfi"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-edbca92760330c87d6f468382e1f6520.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e2ju6"]
+atlas = SubResource("CompressedTexture2D_0mnfi")
+region = Rect2(59, 107, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uaxbo"]
+texture = SubResource("AtlasTexture_e2ju6")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t0jro"]
+atlas = ExtResource("1_wfsbb")
+region = Rect2(59, 155, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rq8os"]
+texture = SubResource("AtlasTexture_t0jro")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p0rno"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-edbca92760330c87d6f468382e1f6520.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chtle"]
+atlas = SubResource("CompressedTexture2D_p0rno")
+region = Rect2(59, 59, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ldm1j"]
+texture = SubResource("AtlasTexture_chtle")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0igds"]
+atlas = ExtResource("1_wfsbb")
+region = Rect2(504, 131, 35, 18)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_irqlu"]
+texture = SubResource("AtlasTexture_0igds")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 3.0
+
+[resource]
+DarkWoodPanel/base_type = &"PanelContainer"
+DayAndNightButton/base_type = &"Button"
+DayAndNightButton/styles/disabled = SubResource("StyleBoxTexture_adl8n")
+DayAndNightButton/styles/focus = SubResource("StyleBoxTexture_ym7sf")
+DayAndNightButton/styles/hover = SubResource("StyleBoxTexture_uaxbo")
+DayAndNightButton/styles/normal = SubResource("StyleBoxTexture_rq8os")
+DayAndNightButton/styles/pressed = SubResource("StyleBoxTexture_ldm1j")
+DayAndNightCounterPanel/base_type = &"PanelContainer"
+DayAndNightCounterPanel/styles/panel = SubResource("StyleBoxTexture_irqlu")
+DayAndNightLabel/base_type = &"Label"
+DayAndNightLabel/font_sizes/font_size = 18
+DayAndNightLabel/fonts/font = ExtResource("2_qxpx7")
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10

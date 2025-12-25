@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://cyuwf8gu2i3yb"]
+
+[ext_resource type="Texture2D" uid="uid://f2ttneiygcsm" path="res://Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Objects/Basic_Grass_Biom_things.png" id="1_a0a2b"]
+[ext_resource type="PackedScene" uid="uid://cj7yi64taffrt" path="res://collectable_component.tscn" id="2_vgnok"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_loqsm"]
+atlas = ExtResource("1_a0a2b")
+region = Rect2(80, 32, 16, 16)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jysic"]
+radius = 8.0
+
+[node name="Log" type="Sprite2D"]
+texture = SubResource("AtlasTexture_loqsm")
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_vgnok")]
+collectable_name = "log"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+shape = SubResource("CircleShape2D_jysic")

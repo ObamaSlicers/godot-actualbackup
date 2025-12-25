@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://c4xqkgxxj1gf4"]
+
+[ext_resource type="Texture2D" uid="uid://f2ttneiygcsm" path="res://Sprout Lands - Sprites - Basic pack/Sprout Lands - Sprites - Basic pack/Objects/Basic_Grass_Biom_things.png" id="1_xg0c3"]
+[ext_resource type="PackedScene" uid="uid://dy0828r7py5h6" path="res://hunt_component.tscn" id="2_14jd8"]
+[ext_resource type="PackedScene" uid="uid://dj3a4nhyqevvg" path="res://damage_component.tscn" id="3_aouyc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e6aqp"]
+atlas = ExtResource("1_xg0c3")
+region = Rect2(16, 0, 32, 32)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sie57"]
+radius = 5.0
+
+[node name="big_tree" type="Sprite2D"]
+texture = SubResource("AtlasTexture_e6aqp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 11)
+shape = SubResource("CircleShape2D_sie57")
+
+[node name="HurtComponent" parent="." instance=ExtResource("2_14jd8")]
+tool = 1
+
+[node name="DamageComponent" parent="." instance=ExtResource("3_aouyc")]
+max_damage = 6
